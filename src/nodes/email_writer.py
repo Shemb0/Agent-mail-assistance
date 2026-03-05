@@ -1,4 +1,4 @@
-from ..agentsi import AGENT_REGISTRY
+from ..agents import AGENT_REGISTRY
 from ..state import GraphState,Email
 
 

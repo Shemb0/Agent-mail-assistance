@@ -24,7 +24,7 @@ def _create_email_writer_agent(use_rag: bool, use_structured_output: bool):
     if use_structured_output:
         email_writer_chain = email_writer_prompt_template | llm.with_structured_output(Email)
         return email_writer_chain
-
+    return email_writer_chain
 def query_or_email():
     """Create an email writer agent with RAG capabilities and raw output"""
     return _create_email_writer_agent(use_rag=True, use_structured_output=False)
